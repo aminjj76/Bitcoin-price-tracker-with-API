@@ -1,0 +1,10 @@
+[
+  {
+    "id": "above_111282.0_usd_1756118757",
+    "target_price": 111282.0,
+    "condition": "above",
+    "currency": "usd",
+    "created_at": "2025-08-25T03:45:57.660077",
+    "triggered": true
+  }
+]
